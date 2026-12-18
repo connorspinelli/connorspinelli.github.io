@@ -10,7 +10,7 @@
 
     <!-- Open Graph / social -->
     <meta property="og:title" content="Connor Spinelli | Biomedical Engineer" />
-    <meta property="og:description" content="Biomedical engineer: devices, robotics, and the tools to build them. Capstone with Terumo Medical, rehab robotics research, machine shop TA, and AI automation at Proscia." />
+    <meta property="og:description" content="Biomedical engineering senior at the University of Delaware. Temperature and pressure instrument for catheter manufacturing, AI automation at Proscia, rehab robotics research, and machining." />
     <meta property="og:image" content="https://connorspinelli.github.io/images/og-card.jpg" />
     <meta property="og:url" content="https://connorspinelli.github.io" />
     <meta property="og:type" content="website" />
@@ -65,11 +65,19 @@
               <div class="cover-copy">
                 <div class="file-label">
                   <span class="file-label-key">File</span>
-                  <span class="file-label-name">Spinelli, Connor</span>
+                  <h1 class="file-label-name">Spinelli, Connor</h1>
                   <span class="file-label-sub">Univ. of Delaware · BS BME '27 · MS Robotics '28</span>
                 </div>
-                <h1 class="cover-title">Biomedical engineer. Devices, robotics, and the tools to build them.</h1>
-                <p class="cover-lead">Machine shop TA, former rehab robotics researcher, and AI automation intern at Proscia.</p>
+                <figure class="cover-quote">
+                  <blockquote><p class="cover-title">“The best way to predict the future is to&nbsp;invent&nbsp;it.”</p></blockquote>
+                  <figcaption>Alan Kay, computing pioneer, Xerox PARC, 1971</figcaption>
+                </figure>
+                <p class="cover-lead">Biomedical engineering senior at Delaware, staying on for an MS in Robotics. This fall I built a temperature and pressure instrument for a catheter manufacturer and used AI to speed up software releases at Proscia.</p>
+                <ol class="cover-index" aria-label="Recent files">
+                  <li><a href="#project-capstone"><span>Capstone</span>Temperature &amp; pressure instrument</a></li>
+                  <li><a href="#project-proscia"><span>Proscia</span>AI for faster releases, $70K/yr saved</a></li>
+                  <li><a href="#project-exoskeleton"><span>BMEG 641</span>Exoskeleton assist vs. resist model</a></li>
+                </ol>
                 <div class="cover-actions">
                   <a href="#work" class="btn btn-ink">Open the files</a>
                   <a href="images/resume.pdf" class="btn btn-line" download="Connor_Spinelli_Resume.pdf">Download résumé</a>
@@ -82,7 +90,7 @@
                 <figcaption>White Mountains, NH</figcaption>
               </figure>
             </div>
-            <p class="stamp stamp--cover">Open to internships &amp; full-time roles</p>
+            <p class="stamp stamp--cover">Seeking Summer 2027 internship</p>
           </div>
         </div>
       </section>
@@ -92,90 +100,138 @@
         <div class="container">
           <div class="folder">
             <h2 class="folder-tab">Projects</h2>
-            <p class="folder-index">4 case files · 5 index cards</p>
+            <p class="folder-index">4 case files · 6 index cards</p>
 
-            <!-- Capstone (in progress) -->
+            <!-- Capstone -->
             <article class="sheet case" id="project-capstone">
               <header class="sheet-label"><span>File 2026-TRM · Capstone, Terumo Medical</span><span>Fall 2026</span></header>
               <div class="case-grid">
                 <div class="case-body">
-                  <h3 class="case-title">Instrumented Sensing Probe</h3>
+                  <h3 class="case-title">Temperature &amp; Pressure Instrument for Catheter Manufacturing</h3>
                   <dl class="case-story">
                     <div>
                       <dt>Goal</dt>
-                      <dd>Measure temperature and pressure at multiple points inside a sponsor manufacturing process, log the data, and report it through a custom GUI.</dd>
-                    </div>
-                    <div>
-                      <dt>Constraints</dt>
-                      <dd>Measure without disturbing the process, survive its conditions, and deliver data the sponsor can use as is.</dd>
+                      <dd>Build an instrument that measures temperature and pressure inside a catheter manufacturing process, so the sponsor can characterize the process and optimize it.</dd>
                     </div>
                     <div>
                       <dt>My role</dt>
-                      <dd>I own the data acquisition firmware and, for my honors contract, a live monitoring app. Team of BME, ECE, and MEEG students.</dd>
+                      <dd>I owned data acquisition: the amplifier and wiring hardware, the firmware that samples every sensor on one clock, and, for my honors contract, a Python logger that turns each run into a CSV and a dashboard. Team of BME, ECE, and MEEG students.</dd>
+                    </div>
+                    <div>
+                      <dt>Result</dt>
+                      <dd>Run on site at the sponsor's facility. Each run is logged and analyzed on the spot: peak temperature and heating rate at every sensor, data-quality checks, and run-to-run comparison.</dd>
                     </div>
                   </dl>
-                  <span class="stamp">In progress</span>
+                  <span class="stamp">Tested on site</span>
                 </div>
                 <figure class="exhibit">
                   <div class="case-media case-media--sketch">
-                    <svg class="probe-art" viewBox="0 0 480 330" role="img" aria-label="Sketch of a sensing probe with four sensor points along its length and two data traces above it">
-                      <g stroke="#1e1b14" fill="none" stroke-linecap="round">
-                        <path d="M40 150 C 90 150, 110 146, 140 132 S 200 82, 240 76 S 320 72, 350 90 S 410 140, 440 146" stroke-width="2.2" />
-                        <path d="M40 150 C 100 150, 130 140, 160 124 S 220 98, 260 96 S 330 100, 360 116 S 420 146, 440 150" stroke="#b3342a" stroke-width="2" stroke-dasharray="7 5" />
-                        <path d="M40 40 V 170 H 446" stroke-width="1.2" />
-                        <rect x="40" y="226" width="400" height="40" rx="20" stroke-width="2" />
-                        <path d="M58 236 H 422" stroke-width=".8" opacity=".5" />
-                        <g stroke-width="1" stroke-dasharray="2 4" opacity=".7">
-                          <line x1="110" y1="226" x2="110" y2="176" />
-                          <line x1="190" y1="226" x2="190" y2="176" />
-                          <line x1="270" y1="226" x2="270" y2="176" />
-                          <line x1="350" y1="226" x2="350" y2="176" />
+                    <svg class="probe-art" viewBox="0 0 480 360" role="img" aria-label="System diagram: a probe with three temperature and two pressure sensing points feeds amplifiers and a microcontroller running data acquisition firmware, which streams over USB to a Python logger that writes a CSV and a dashboard for each run">
+                      <defs>
+                        <marker id="exa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                          <path d="M0 0 L10 5 L0 10 z" fill="#1e1b14" />
+                        </marker>
+                      </defs>
+                      <g font-family="Courier Prime, Courier New, monospace" fill="#4a4232">
+                        <text x="237" y="38" font-size="11" letter-spacing="1.2" text-anchor="middle">INSTRUMENTED PROBE</text>
+                      </g>
+                      <g stroke="#1e1b14" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <!-- probe body -->
+                        <rect x="78" y="50" width="318" height="28" rx="14" stroke-width="2" />
+                        <path d="M96 58 H 380" stroke-width=".8" opacity=".45" />
+                        <!-- direction of travel -->
+                        <path d="M410 64 H 456" stroke-width="1.4" marker-end="url(#exa-arrow)" />
+                        <!-- lead bundle out of the probe -->
+                        <path d="M78 61 H 54 Q 46 61 46 69 V 140" stroke-width="1.2" />
+                        <path d="M78 64 H 58 Q 50 64 50 72 V 140" stroke-width="1.2" />
+                        <path d="M78 67 H 62 Q 54 67 54 75 V 140" stroke-width="1.2" />
+                        <path d="M78 70 H 22 Q 14 70 14 78 V 189 Q 14 197 22 197 H 24" stroke-width="1.2" stroke="#2f5c8a" />
+                        <!-- hardware -->
+                        <rect x="24" y="142" width="112" height="30" stroke-width="1.6" />
+                        <rect x="24" y="182" width="112" height="30" stroke-width="1.6" />
+                        <rect x="176" y="142" width="128" height="70" stroke-width="2" />
+                        <rect x="336" y="142" width="120" height="70" stroke-width="1.6" />
+                        <path d="M136 157 H 172" stroke-width="1.4" marker-end="url(#exa-arrow)" />
+                        <path d="M136 197 H 172" stroke-width="1.4" marker-end="url(#exa-arrow)" />
+                        <path d="M304 177 H 332" stroke-width="1.4" marker-end="url(#exa-arrow)" />
+                        <!-- start/stop button -->
+                        <circle cx="196" cy="194" r="7" stroke-width="1.4" />
+                        <!-- output fan-out -->
+                        <path d="M396 212 V 252" stroke-width="1.4" marker-end="url(#exa-arrow)" />
+                        <path d="M362 298 H 344" stroke-width="1.4" marker-end="url(#exa-arrow)" />
+                        <!-- csv sheet -->
+                        <path d="M362 256 H 416 L 430 270 V 340 H 362 Z" stroke-width="1.6" />
+                        <path d="M416 256 V 270 H 430" stroke-width="1.2" />
+                        <g stroke-width=".9" opacity=".55">
+                          <path d="M370 284 H 422" /><path d="M370 294 H 422" /><path d="M370 304 H 422" /><path d="M370 314 H 422" /><path d="M370 324 H 422" />
+                          <path d="M386 278 V 330" /><path d="M404 278 V 330" />
                         </g>
+                        <!-- dashboard -->
+                        <rect x="24" y="256" width="316" height="84" stroke-width="1.6" />
+                        <path d="M24 270 H 340" stroke-width=".9" opacity=".55" />
+                        <path d="M38 330 V 280 M 38 330 H 328" stroke-width="1" />
+                        <path d="M40 326 C 80 326, 96 325, 112 312 S 140 284, 154 286 S 188 312, 228 320 S 296 325, 326 326" stroke-width="2" />
+                        <path d="M40 327 C 86 327, 104 324, 122 314 S 154 294, 170 296 S 206 316, 242 322 S 300 326, 326 327" stroke="#b3342a" stroke-width="1.8" stroke-dasharray="6 4" />
+                        <path d="M40 328 C 94 328, 114 326, 134 318 S 168 304, 184 306 S 220 320, 256 324 S 304 327, 326 328" stroke="#2f5c8a" stroke-width="1.6" />
                       </g>
-                      <g fill="#b3342a">
-                        <circle cx="110" cy="246" r="6" /><circle cx="190" cy="246" r="6" /><circle cx="270" cy="246" r="6" /><circle cx="350" cy="246" r="6" />
+                      <!-- sensing points -->
+                      <g fill="#b3342a"><circle cx="140" cy="64" r="5.5" /><circle cx="236" cy="64" r="5.5" /><circle cx="332" cy="64" r="5.5" /></g>
+                      <g fill="#2f5c8a"><rect x="183" y="59" width="10" height="10" /><rect x="279" y="59" width="10" height="10" /></g>
+                      <circle cx="153" cy="285.5" r="3.5" fill="#1e1b14" />
+                      <g font-family="Courier Prime, Courier New, monospace" font-size="12" fill="#4a4232" text-anchor="middle">
+                        <text x="140" y="96">T1</text><text x="188" y="96">P1</text><text x="236" y="96">T2</text><text x="284" y="96">P2</text><text x="332" y="96">T3</text>
+                        <text x="433" y="84" font-size="11">travel</text>
+                        <text x="80" y="162" fill="#1e1b14">TC amps ×3</text>
+                        <text x="80" y="202" fill="#1e1b14">pressure ×2</text>
+                        <text x="240" y="164" fill="#1e1b14" font-weight="700">MICROCONTROLLER</text>
+                        <text x="240" y="180">DAQ firmware</text>
+                        <text x="250" y="198" font-size="11" text-anchor="start" dx="-38">start/stop</text>
+                        <text x="396" y="168" fill="#1e1b14" font-weight="700">LAPTOP</text>
+                        <text x="396" y="184">Python logger</text>
+                        <text x="396" y="200" font-size="11">USB serial</text>
+                        <text x="396" y="354" font-size="11">data.csv</text>
+                        <text x="181" y="354" font-size="11">dashboard: peaks, rates, run compare</text>
                       </g>
-                      <g class="probe-label" fill="#4a4232">
-                        <text x="48" y="36">T, P</text>
-                        <text x="404" y="190">t</text>
-                        <text x="100" y="296">S1</text><text x="180" y="296">S2</text><text x="260" y="296">S3</text><text x="340" y="296">S4</text>
+                      <g font-family="Courier Prime, Courier New, monospace" font-size="10" fill="#4a4232">
+                        <text x="32" y="266">RUN 04</text>
+                        <text x="332" y="266" text-anchor="end">T1  T2  T3</text>
                       </g>
                     </svg>
                   </div>
-                  <figcaption>Exhibit A · Concept sketch</figcaption>
+                  <figcaption>Exhibit A · System diagram (sensor layout simplified)</figcaption>
                 </figure>
               </div>
             </article>
 
             <!-- Proscia -->
             <article class="sheet case case--flip" id="project-proscia">
-              <header class="sheet-label"><span>File 2026-PRS · Internship, Proscia</span><span>Summer 2026 to present</span></header>
+              <header class="sheet-label"><span>File 2026-PRS · Internship, Proscia (now part of Agilent)</span><span>Jun to Dec 2026</span></header>
               <div class="case-grid">
                 <div class="case-body">
-                  <h3 class="case-title">AI Agent Pipeline for Release Docs</h3>
+                  <h3 class="case-title">Faster Software Releases with AI</h3>
                   <dl class="case-story">
                     <div>
                       <dt>Problem</dt>
-                      <dd>Each release has to go from Jira tickets to user guides and release notes, with every claim traceable to its source.</dd>
+                      <dd>A regulated software team shipped 14 releases in 6 months, each needing release notes, user-guide updates, and a patch defect list traced back to Jira. The docs lived in Paligo, a ~$70K/yr license.</dd>
                     </div>
                     <div>
                       <dt>What I did</dt>
-                      <dd>Built a two-stage Python agent pipeline, then packaged it as 6 agent skills and 2 MCP connectors that non-engineers can install and run.</dd>
+                      <dd>Built AI agent pipelines, skills, and plugins that draft each release's documents straight from Jira, packaged so non-engineers can install and run them. Then I led the move of the full documentation library from Paligo to Google Drive, using Claude to write the export, conversion, and audit scripts.</dd>
                     </div>
                     <div>
                       <dt>Result</dt>
-                      <dd>Drafts come out with every claim cited. I also brought a 100-page user guide to Section 508 compliance.</dd>
+                      <dd>Release docs now start as cited drafts instead of blank pages, which is expected to save hours of writing per release; the team is measuring it over the next release cycles. The audits confirmed 100% of the content transferred, so the company can drop the Paligo license.</dd>
                     </div>
                   </dl>
-                  <span class="stamp">Ongoing</span>
+                  <span class="stamp">Delivered</span>
                 </div>
                 <figure class="exhibit">
                   <div class="case-media case-media--tally">
                     <dl class="tally">
-                      <div><dt>Tests</dt><dd>282</dd></div>
-                      <div><dt>Design controls</dt><dd>37</dd></div>
+                      <div><dt>Releases supported</dt><dd>14</dd></div>
+                      <div><dt>Yearly license cut</dt><dd>$70K</dd></div>
+                      <div><dt>Content migrated</dt><dd>100%</dd></div>
                       <div><dt>Agent skills</dt><dd>6</dd></div>
-                      <div><dt>Claims cited</dt><dd>100%</dd></div>
                     </dl>
                   </div>
                   <figcaption>Exhibit B · Tally</figcaption>
@@ -282,6 +338,21 @@
             <!-- More projects -->
             <h3 class="subhead">Index cards</h3>
             <div class="cards">
+              <article class="card" id="project-exoskeleton">
+                <a class="card-media" href="images/exoskeleton-presentation.pdf" target="_blank" rel="noopener" data-pdf="images/exoskeleton-presentation.pdf" data-title="Knee-Only Human + Exoskeleton Model: Slides">
+                  <img src="images/work/exoskeleton-results.jpg" alt="Simulated knee angle and human torque over one swing with the exoskeleton set to assist, stay transparent, or resist" loading="lazy" width="1400" height="875" />
+                </a>
+                <div class="card-body">
+                  <p class="card-meta"><span>Biomechatronics</span><span>Fall 2026</span></p>
+                  <h4 class="card-title">Exoskeleton Assist vs. Resist Model</h4>
+                  <p>Modeled a leg in a stroke-rehab exoskeleton (Bergmann et al., 2023) and matched the paper's measured knee response. Assisting cut the wearer's effort to 46%; resisting raised it 3.65×.</p>
+                  <p class="card-links">
+                    <a class="card-link" href="images/exoskeleton-presentation.pdf" target="_blank" rel="noopener" data-pdf="images/exoskeleton-presentation.pdf" data-title="Knee-Only Human + Exoskeleton Model: Slides">Slides <span aria-hidden="true">↗</span></a>
+                    <a class="card-link" href="images/exoskeleton-report.pdf" target="_blank" rel="noopener" data-pdf="images/exoskeleton-report.pdf" data-title="Knee-Only Human + Exoskeleton Model: Report">Report <span aria-hidden="true">↗</span></a>
+                  </p>
+                </div>
+              </article>
+
               <article class="card" id="project-control-box">
                 <div class="card-media">
                   <img src="images/work/control-box.jpg" alt="Inside the StretchWrist control box: circuit boards, motor drivers, power supplies, and wiring" loading="lazy" width="1088" height="684" />
@@ -410,8 +481,8 @@
                     <div><dt>Name</dt><dd>Connor Spinelli</dd></div>
                     <div><dt>Program</dt><dd>BS Biomedical Engineering, Honors · 4+1 MS Robotics</dd></div>
                     <div><dt>Minor</dt><dd>Biomechanical Engineering</dd></div>
-                    <div><dt>GPA</dt><dd>3.62</dd></div>
-                    <div><dt>Dean's List</dt><dd>4 semesters</dd></div>
+                    <div><dt>GPA</dt><dd>3.65</dd></div>
+                    <div><dt>Dean's List</dt><dd>5 semesters</dd></div>
                   </dl>
                   <blockquote class="pull">
                     <p>Behind every good design is a pile of failed ones somebody learned from.</p>

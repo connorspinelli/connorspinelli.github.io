@@ -471,7 +471,16 @@ h1, h2, h3, h4 { line-height: 1.1; text-wrap: balance; }
   font-size: clamp(2.2rem, 5vw, 3.9rem);
   line-height: 1.02;
   letter-spacing: -.025em;
-  max-width: 17ch;
+  max-width: 19ch;
+}
+
+.cover-quote figcaption {
+  margin-top: .9rem;
+  font-family: var(--font-type);
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
 }
 
 .cover-lead {
@@ -480,6 +489,34 @@ h1, h2, h3, h4 { line-height: 1.1; text-wrap: balance; }
   color: var(--ink-2);
   font-size: clamp(1.05rem, 1.4vw, 1.2rem);
 }
+
+/* "Recent files" index, typed onto the cover */
+.cover-index {
+  list-style: none;
+  margin-top: 1.6rem;
+  max-width: 34rem;
+  border-top: 1px solid var(--manila-edge);
+}
+.cover-index a {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  min-height: 44px;
+  padding: .6rem 0;
+  border-bottom: 1px solid var(--manila-edge);
+  color: var(--ink);
+  font-weight: 600;
+}
+.cover-index span {
+  font-family: var(--font-type);
+  font-weight: 400;
+  font-size: .75rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--stamp);
+}
+.cover-index a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .cover-actions {
   display: flex;
@@ -739,6 +776,8 @@ h1, h2, h3, h4 { line-height: 1.1; text-wrap: balance; }
   align-self: flex-start;
 }
 .card-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.card-links { display: flex; gap: 1.25rem; margin-top: auto; }
+.card-links .card-link { margin-top: 0; }
 
 /* ============================================================
    Experience — timesheet (Gantt), positions, tools

@@ -18,13 +18,13 @@ const EXPERIENCE = [
   { label: 'INBRE Summer Research', title: 'Undergraduate Researcher', org: 'Delaware INBRE',
     type: 'research', start: '2025-06', end: '2025-08', projects: [['EMG comparison', 'project-emg']] },
   { label: 'Machine Shop TA', title: 'Machine Shop Teaching Assistant', org: 'Spencer Lab Design Studio, UD',
-    type: 'work', start: '2025-08', end: null, note: '100+ students a semester; senior design builds for NASA, Merck, Bloom Energy, Under Armour.' },
+    type: 'work', start: '2025-08', end: '2026-12', note: '100+ students a semester; senior design builds for NASA, Merck, Bloom Energy, Under Armour.' },
   { label: 'Biomechanical Eng. Minor', title: 'Biomechanical Engineering Minor', org: 'University of Delaware',
     type: 'education', start: '2026-02', milestone: true, inList: false },
-  { label: 'Proscia', title: 'AI Automation Intern', org: 'Proscia, Philadelphia',
-    type: 'work', start: '2026-06', end: null, note: 'Part-time during the school year.', projects: [['AI agent pipeline', 'project-proscia']] },
+  { label: 'Proscia', title: 'AI Automation Intern', org: 'Proscia (now part of Agilent), Philadelphia',
+    type: 'work', start: '2026-06', end: '2026-12', note: 'AI release automation; moved the docs library off a ~$70K/yr license.', projects: [['Faster releases', 'project-proscia']] },
   { label: 'Capstone, Terumo Medical', title: 'Capstone Design', org: 'Sponsored by Terumo Medical',
-    type: 'education', start: '2026-08', end: '2027-05', inList: false },
+    type: 'education', start: '2026-08', end: '2026-12', inList: false },
   { label: '4+1 MS Robotics', title: 'MS Robotics (4+1)', org: 'University of Delaware',
     type: 'education', start: '2026-08', end: '2028-05', inList: false },
 ];
@@ -50,7 +50,7 @@ const pct = months => `${(Math.max(0, Math.min(months, TOTAL)) / TOTAL) * 100}%`
 const dateRange = e => {
   if (e.milestone) return fmt(e.start);
   if (!e.end) return `${fmt(e.start)} to present`;
-  const future = monthIdx(e.end) + 1 > todayPos;
+  const future = monthIdx(e.end) > todayPos;   // still running after the current month starts
   return `${fmt(e.start)} to ${fmt(e.end)}${future ? ' (expected)' : ''}`;
 };
 
@@ -83,7 +83,8 @@ function renderGantt() {
     if (e.milestone) {
       marks = `<div class="g-milestone" data-i="${i}" style="--l:${pct(s + 0.5)}"></div>`;
     } else {
-      const end = e.end ? monthIdx(e.end) + 1 : todayPos;
+      // A role that ends this month is drawn solid up to today, not as planned
+      const end = !e.end || e.end === todayYM ? todayPos : monthIdx(e.end) + 1;
       const split = Math.min(Math.max(todayPos, s), end);
       marks = '';
       if (split > s) marks += `<div class="g-bar${e.todo ? ' g-bar--todo' : ''}" data-i="${i}" style="--l:${pct(s)};--w:calc(${pct(split)} - ${pct(s)})"></div>`;
