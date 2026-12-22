@@ -10,9 +10,11 @@
 
     <!-- Open Graph / social -->
     <meta property="og:title" content="Connor Spinelli | Biomedical Engineer" />
-    <meta property="og:description" content="Biomedical engineering senior at the University of Delaware. Temperature and pressure instrument for catheter manufacturing, AI automation at Proscia, rehab robotics research, and machining." />
+    <meta property="og:description" content="Biomedical engineering senior at the University of Delaware. Medical device design, sensor instrumentation, AI automation at Proscia, rehab robotics research, and machining." />
     <meta property="og:image" content="https://connorspinelli.github.io/images/og-card.jpg" />
     <meta property="og:url" content="https://connorspinelli.github.io" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
 
@@ -61,36 +63,26 @@
       <section class="cover" id="top">
         <div class="container">
           <div class="folder folder--cover">
-            <div class="cover-grid">
-              <div class="cover-copy">
-                <div class="file-label">
-                  <span class="file-label-key">File</span>
-                  <h1 class="file-label-name">Spinelli, Connor</h1>
-                  <span class="file-label-sub">Univ. of Delaware · BS BME '27 · MS Robotics '28</span>
-                </div>
-                <figure class="cover-quote">
-                  <blockquote><p class="cover-title">“The best way to predict the future is to&nbsp;invent&nbsp;it.”</p></blockquote>
-                  <figcaption>Alan Kay, computing pioneer, Xerox PARC, 1971</figcaption>
-                </figure>
-                <p class="cover-lead">Biomedical engineering senior at Delaware, staying on for an MS in Robotics. This fall I built a temperature and pressure instrument for a catheter manufacturer and used AI to speed up software releases at Proscia.</p>
-                <ol class="cover-index" aria-label="Recent files">
-                  <li><a href="#project-capstone"><span>Capstone</span>Temperature &amp; pressure instrument</a></li>
-                  <li><a href="#project-proscia"><span>Proscia</span>AI for faster releases, $70K/yr saved</a></li>
-                  <li><a href="#project-exoskeleton"><span>BMEG 641</span>Exoskeleton assist vs. resist model</a></li>
-                </ol>
-                <div class="cover-actions">
-                  <a href="#work" class="btn btn-ink">Open the files</a>
-                  <a href="images/resume.pdf" class="btn btn-line" download="Connor_Spinelli_Resume.pdf">Download résumé</a>
-                </div>
-              </div>
-
-              <figure class="print print--clip cover-photo">
-                <span class="clip" aria-hidden="true"></span>
-                <img src="images/life/hike.jpg" alt="Connor standing on a rocky ridge above treeline in the White Mountains with a backpack and trekking poles" width="1200" height="1600" fetchpriority="high" />
-                <figcaption>White Mountains, NH</figcaption>
-              </figure>
+            <figure class="print banner">
+              <span class="tape" aria-hidden="true"></span>
+              <img src="images/work/speaking-banner.jpg" alt="Connor standing and presenting to a conference room of colleagues at Proscia" width="2000" height="500" fetchpriority="high" />
+            </figure>
+            <div class="file-label">
+              <h1 class="file-label-name">Connor Spinelli</h1>
+              <p class="file-label-title"><span>Biomedical Engineering, Honors</span> <span>4+1 MS Robotics</span></p>
+              <p class="file-label-sub">University of Delaware · GPA 3.65</p>
             </div>
-            <p class="stamp stamp--cover">Seeking Summer 2027 internship</p>
+            <figure class="cover-quote">
+              <blockquote><p>“The best way to predict the future is to&nbsp;invent&nbsp;it.”</p></blockquote>
+              <figcaption>Alan Kay</figcaption>
+            </figure>
+            <div class="cover-foot">
+              <div class="cover-actions">
+                <a href="#work" class="btn btn-ink">Open the files</a>
+                <a href="images/resume.pdf" class="btn btn-line" download="Connor_Spinelli_Resume.pdf">Download résumé</a>
+              </div>
+              <p class="stamp">Seeking Summer 2027 internship</p>
+            </div>
           </div>
         </div>
       </section>
@@ -102,16 +94,78 @@
             <h2 class="folder-tab">Projects</h2>
             <p class="folder-index">4 case files · 6 index cards</p>
 
-            <!-- Capstone -->
-            <article class="sheet case" id="project-capstone">
-              <header class="sheet-label"><span>File 2026-TRM · Capstone, Terumo Medical</span><span>Fall 2026</span></header>
+            <!-- Wrist support -->
+            <article class="sheet case" id="project-wrist-catheter">
+              <header class="sheet-label"><span>File 2026-JD · Junior Design</span><span>Spring 2026</span></header>
               <div class="case-grid">
                 <div class="case-body">
-                  <h3 class="case-title">Temperature &amp; Pressure Instrument for Catheter Manufacturing</h3>
+                  <h3 class="case-title">Wrist Support for Catheter Insertion</h3>
+                  <dl class="case-story">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>If the wrist moves during radial artery catheter placement in the ICU, the catheter can dislodge and pressure readings become unreliable.</dd>
+                    </div>
+                    <div>
+                      <dt>What I did</dt>
+                      <dd>Redesigned an existing support for mass manufacture with a 5-person team. I led concepts and 3D-printed prototypes.</dd>
+                    </div>
+                    <div>
+                      <dt>Key decision</dt>
+                      <dd>Moved from a ratchet-and-pawl to a spring-loaded indexing plunger, and sized the platforms from anthropometric data.</dd>
+                    </div>
+                    <div>
+                      <dt>Result</dt>
+                      <dd>Carried through fabrication. I CNC machined the final parts from Delrin.</dd>
+                    </div>
+                  </dl>
+                  <span class="stamp">Fabricated</span>
+                </div>
+                <figure class="exhibit">
+                  <div class="case-media case-media--stage" data-view="model">
+                    <model-viewer
+                      src="models/wrist-support.glb"
+                      poster="images/work/wrist-support.jpg"
+                      alt="Interactive 3D model of the wrist support for radial artery catheter insertion"
+                      loading="lazy"
+                      camera-controls
+                      auto-rotate
+                      auto-rotate-delay="800"
+                      rotation-per-second="18deg"
+                      interaction-prompt="none"
+                      environment-image="neutral"
+                      shadow-intensity="1"
+                      shadow-softness="0.8"
+                      exposure="1.05"
+                      camera-orbit="45deg 68deg auto"
+                      field-of-view="24deg"
+                    ></model-viewer>
+                    <img class="case-annotated" src="images/work/wrist-support.jpg" alt="Annotated render of the wrist support: forearm support, foam padding, Velcro attachment, hinge, hinge pin, plunger spring pin, hand support, and catheter securement hub" loading="lazy" width="960" height="720" />
+                    <div class="view-toggle" role="group" aria-label="Choose view">
+                      <button type="button" data-set-view="model" aria-pressed="true">3D</button>
+                      <button type="button" data-set-view="annotated" aria-pressed="false">Annotated</button>
+                    </div>
+                  </div>
+                  <figcaption>Exhibit A · Drag to rotate</figcaption>
+                  <dl class="facts">
+                    <div><dt>Prototypes</dt><dd>3</dd></div>
+                    <div><dt>Locks every</dt><dd>5°</dd></div>
+                    <div><dt>Wrist hold</dt><dd>10–20°</dd></div>
+                    <div><dt>Spent of $200</dt><dd>$74</dd></div>
+                  </dl>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Capstone -->
+            <article class="sheet case case--flip" id="project-capstone">
+              <header class="sheet-label"><span>File 2026-CAP · Senior Capstone, industry sponsor</span><span>Fall 2026</span></header>
+              <div class="case-grid">
+                <div class="case-body">
+                  <h3 class="case-title">Multi-Point Temperature &amp; Pressure Instrument</h3>
                   <dl class="case-story">
                     <div>
                       <dt>Goal</dt>
-                      <dd>Build an instrument that measures temperature and pressure inside a catheter manufacturing process, so the sponsor can characterize the process and optimize it.</dd>
+                      <dd>Build an instrument that measures temperature and pressure at several points at once, so an industry sponsor can characterize a manufacturing process.</dd>
                     </div>
                     <div>
                       <dt>My role</dt>
@@ -198,13 +252,13 @@
                       </g>
                     </svg>
                   </div>
-                  <figcaption>Exhibit A · System diagram (sensor layout simplified)</figcaption>
+                  <figcaption>Exhibit B · System diagram (sensor layout simplified)</figcaption>
                 </figure>
               </div>
             </article>
 
             <!-- Proscia -->
-            <article class="sheet case case--flip" id="project-proscia">
+            <article class="sheet case" id="project-proscia">
               <header class="sheet-label"><span>File 2026-PRS · Internship, Proscia (now part of Agilent)</span><span>Jun to Dec 2026</span></header>
               <div class="case-grid">
                 <div class="case-body">
@@ -229,64 +283,12 @@
                   <div class="case-media case-media--tally">
                     <dl class="tally">
                       <div><dt>Releases supported</dt><dd>14</dd></div>
-                      <div><dt>Yearly license cut</dt><dd>$70K</dd></div>
+                      <div><dt>License it can drop, per yr</dt><dd>$70K</dd></div>
                       <div><dt>Content migrated</dt><dd>100%</dd></div>
                       <div><dt>Agent skills</dt><dd>6</dd></div>
                     </dl>
                   </div>
-                  <figcaption>Exhibit B · Tally</figcaption>
-                </figure>
-              </div>
-            </article>
-
-            <!-- Wrist support -->
-            <article class="sheet case" id="project-wrist-catheter">
-              <header class="sheet-label"><span>File 2026-JD · Junior Design</span><span>Spring 2026</span></header>
-              <div class="case-grid">
-                <div class="case-body">
-                  <h3 class="case-title">Wrist Support for Catheter Insertion</h3>
-                  <dl class="case-story">
-                    <div>
-                      <dt>Problem</dt>
-                      <dd>If the wrist moves during radial artery catheter placement in the ICU, the catheter can dislodge and pressure readings become unreliable.</dd>
-                    </div>
-                    <div>
-                      <dt>What I did</dt>
-                      <dd>Redesigned an existing support for mass manufacture with a 5-person team. I led concepts and 3D-printed prototypes, and we added adjustable wrist extension and a catheter securement attachment.</dd>
-                    </div>
-                    <div>
-                      <dt>Result</dt>
-                      <dd>Carried through fabrication. I CNC machined the final parts from Delrin.</dd>
-                    </div>
-                  </dl>
-                  <span class="stamp">Fabricated</span>
-                </div>
-                <figure class="exhibit">
-                  <div class="case-media case-media--stage" data-view="model">
-                    <model-viewer
-                      src="models/wrist-support.glb"
-                      poster="images/work/wrist-support.jpg"
-                      alt="Interactive 3D model of the wrist support for radial artery catheter insertion"
-                      loading="lazy"
-                      camera-controls
-                      auto-rotate
-                      auto-rotate-delay="800"
-                      rotation-per-second="18deg"
-                      interaction-prompt="none"
-                      environment-image="neutral"
-                      shadow-intensity="1"
-                      shadow-softness="0.8"
-                      exposure="1.05"
-                      camera-orbit="45deg 68deg auto"
-                      field-of-view="24deg"
-                    ></model-viewer>
-                    <img class="case-annotated" src="images/work/wrist-support.jpg" alt="Annotated render of the wrist support: forearm support, foam padding, Velcro attachment, hinge, hinge pin, plunger spring pin, hand support, and catheter securement hub" loading="lazy" width="960" height="720" />
-                    <div class="view-toggle" role="group" aria-label="Choose view">
-                      <button type="button" data-set-view="model" aria-pressed="true">3D</button>
-                      <button type="button" data-set-view="annotated" aria-pressed="false">Annotated</button>
-                    </div>
-                  </div>
-                  <figcaption>Exhibit C · Drag to rotate</figcaption>
+                  <figcaption>Exhibit C · Tally</figcaption>
                 </figure>
               </div>
             </article>
@@ -314,7 +316,7 @@
                   <span class="stamp">Fit verified</span>
                 </div>
                 <figure class="exhibit">
-                  <div class="case-media case-media--stage">
+                  <div class="case-media case-media--stage" data-view="annotated">
                     <model-viewer
                       src="models/mri-structure.glb"
                       poster="images/work/mri-structure.jpg"
@@ -329,18 +331,26 @@
                       shadow-intensity="0.8"
                       exposure="0.95"
                     ></model-viewer>
+                    <img class="case-annotated case-photo" src="images/work/mri-built.jpg" alt="The finished plywood and brass arm support standing in the lab" loading="lazy" width="1050" height="787" />
+                    <div class="view-toggle" role="group" aria-label="Choose view">
+                      <button type="button" data-set-view="annotated" aria-pressed="true">Built</button>
+                      <button type="button" data-set-view="model" aria-pressed="false">3D</button>
+                    </div>
                   </div>
-                  <figcaption>Exhibit D · Drag to rotate</figcaption>
+                  <figcaption>Exhibit D · Finished build and CAD model</figcaption>
                 </figure>
               </div>
             </article>
 
             <!-- More projects -->
             <h3 class="subhead">Index cards</h3>
-            <div class="cards">
+            <div class="cards" role="region" aria-label="More projects" tabindex="0">
               <article class="card" id="project-exoskeleton">
                 <a class="card-media" href="images/exoskeleton-presentation.pdf" target="_blank" rel="noopener" data-pdf="images/exoskeleton-presentation.pdf" data-title="Knee-Only Human + Exoskeleton Model: Slides">
-                  <img src="images/work/exoskeleton-results.jpg" alt="Simulated knee angle and human torque over one swing with the exoskeleton set to assist, stay transparent, or resist" loading="lazy" width="1400" height="875" />
+                  <picture>
+                    <source srcset="images/work/exoskeleton-results.jpg" media="(prefers-reduced-motion: reduce)" />
+                    <img src="images/work/exoskeleton-swing.gif" alt="Animation of a simulated knee swing in the exoskeleton with human and exoskeleton torque" loading="lazy" />
+                  </picture>
                 </a>
                 <div class="card-body">
                   <p class="card-meta"><span>Biomechatronics</span><span>Fall 2026</span></p>
@@ -421,6 +431,11 @@
           <div class="folder folder--alt">
             <h2 class="folder-tab">Experience</h2>
 
+            <div class="sheet">
+              <header class="sheet-label"><span>Positions held</span><span>Most recent first</span></header>
+              <ol class="xp-list" id="xp-list" aria-label="Experience, most recent first"></ol>
+            </div>
+
             <div class="sheet sheet--grid">
               <header class="sheet-label"><span>Timesheet · Aug 2023 to Aug 2027</span><span>Striped = planned</span></header>
               <div class="legend" aria-hidden="true">
@@ -431,11 +446,6 @@
               </div>
               <!-- Rendered by script.js from the EXPERIENCE array -->
               <div class="gantt" id="gantt" aria-hidden="true"></div>
-            </div>
-
-            <div class="sheet">
-              <header class="sheet-label"><span>Positions held</span><span>Most recent first</span></header>
-              <ol class="xp-list" id="xp-list" aria-label="Experience, most recent first"></ol>
             </div>
 
             <div class="sheet">
@@ -520,7 +530,12 @@
               <figure class="print tile tile--portrait">
                 <span class="tape" aria-hidden="true"></span>
                 <img src="images/life/patriots.jpg" alt="Connor in a Patriots jersey raising a fist in falling snow outside the stadium at night" loading="lazy" width="1200" height="1600" />
-                <figcaption>Patriots game in the snow</figcaption>
+                <figcaption>Patriots game</figcaption>
+              </figure>
+              <figure class="print tile tile--hike">
+                <span class="tape" aria-hidden="true"></span>
+                <img src="images/life/hike.jpg" alt="Connor standing on a rocky ridge above treeline in the White Mountains with a backpack and trekking poles" loading="lazy" width="1200" height="1600" />
+                <figcaption>White Mountains, NH</figcaption>
               </figure>
             </div>
           </div>

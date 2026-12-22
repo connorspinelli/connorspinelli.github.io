@@ -23,7 +23,7 @@ const EXPERIENCE = [
     type: 'education', start: '2026-02', milestone: true, inList: false },
   { label: 'Proscia', title: 'AI Automation Intern', org: 'Proscia (now part of Agilent), Philadelphia',
     type: 'work', start: '2026-06', end: '2026-12', note: 'AI release automation; moved the docs library off a ~$70K/yr license.', projects: [['Faster releases', 'project-proscia']] },
-  { label: 'Capstone, Terumo Medical', title: 'Capstone Design', org: 'Sponsored by Terumo Medical',
+  { label: 'Senior Capstone', title: 'Capstone Design', org: 'Industry-sponsored',
     type: 'education', start: '2026-08', end: '2026-12', inList: false },
   { label: '4+1 MS Robotics', title: 'MS Robotics (4+1)', org: 'University of Delaware',
     type: 'education', start: '2026-08', end: '2028-05', inList: false },
